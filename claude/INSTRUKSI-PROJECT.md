@@ -1,0 +1,42 @@
+# Instruksi Proyek — Seri "Mode Bertahan"
+
+> Draf awal dari Claude. Silakan ubah, tambah, atau hapus bagian mana pun.
+> Claude akan membaca file ini setiap kali mulai kerja di folder survival-series.
+
+## Tentang seri
+- Video edukatif pendek tentang bertahan dalam kondisi darurat sehari-hari.
+- Gaya: kartun panggung, format vertikal 9:16.
+- Platform: TikTok / YouTube Shorts / Reels.
+
+## Episode yang sudah ada
+- internet-mati
+- listrik-padam
+- tas-siaga
+- gempa-bumi
+- banjir
+- gas-bocor
+- kebakaran-rumah
+(Semua folder episode ada di dalam ~/Movies/survival-series.)
+
+## Standar produksi
+- Voice over: edge-tts suara Thalita, nada ceria.
+- SFX di momen penting.
+- Caption hanya untuk kata-kata penting.
+- Hasil akhir: MP4 siap upload.
+
+## Struktur folder
+- Setiap episode punya folder sendiri bernama topiknya, misalnya `listrik-padam/`
+- Isi khas per episode: `index.html` (animasi), `buat-vo.sh`, `vo-01.mp3` dst., dan MP4 hasil render (`<topik>-<durasi>_caption_viral.mp4`)
+- (Tambahkan aturan penamaan file, folder aset, dll.)
+
+## Aturan kerja untuk Claude
+- (Contoh: selalu tanya dulu sebelum menimpa file render lama.)
+- (Contoh: durasi maksimal per episode.)
+
+## Kerja dari tablet (Termux)
+- Repo ini di-clone dari GitHub; file audio (`*.mp3`, `*.wav`) tidak ikut, buat ulang dengan `bash buat-vo.sh` dan `node sfx.mjs`.
+- Di Termux bisa: menyunting naskah, kode adegan (`<topik>.js`), `blocks.json`, membuat VO, dan menjalankan `python3 build.py`.
+- Render MP4 butuh Chrome headless (puppeteer), jadi dilakukan di Mac.
+
+## Catatan lain
+- 

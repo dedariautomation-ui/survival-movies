@@ -1,0 +1,8 @@
+# audio antara (bisa dibuat ulang dengan buat-vo.sh dan sfx.mjs)
+*.wav
+*.mp3
+contoh-suara/
+# render antara; yang disimpan hanya *_caption_viral.mp4
+*.mp4
+!*_caption_viral.mp4
+.DS_Store
