@@ -1,0 +1,23 @@
+/* lapisan long form 1920×1080: subtitle, chip bab, kartu info, kartu judul */
+#stage{width:1920px;height:1080px}
+.lf-subs{position:absolute;left:0;right:0;bottom:112px;height:0;z-index:45;pointer-events:none}
+.lf-sub{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;opacity:0}
+.lf-sub span{font-family:"Archivo",sans-serif;font-weight:720;font-stretch:96%;font-size:50px;line-height:1.16;color:#fff;background:rgba(18,25,48,.86);
+  padding:13px 32px 15px;border-radius:20px;max-width:1380px;text-align:center;letter-spacing:-.005em;box-shadow:0 10px 30px rgba(10,14,30,.28)}
+.lf-sub em,.lf-card em{font-style:normal;color:#ffb23e;font-weight:860}
+.lf-chip{position:absolute;left:60px;top:48px;z-index:31;display:flex;align-items:center;gap:16px;background:rgba(18,25,48,.9);border-radius:18px;padding:10px 24px 10px 12px;
+  font-family:"Archivo",sans-serif;opacity:0;box-shadow:0 8px 24px rgba(10,14,30,.25)}
+.lf-chip b{background:#ffb23e;color:#19223f;font-weight:900;font-size:26px;border-radius:11px;padding:6px 14px;letter-spacing:.02em}
+.lf-chip span{color:#fff;font-weight:820;font-size:30px;font-stretch:92%;letter-spacing:.04em;text-transform:uppercase}
+.lf-card{position:absolute;top:150px;width:590px;z-index:29;background:rgba(18,25,48,.94);border-radius:28px;padding:30px 36px 34px;font-family:"Archivo",sans-serif;opacity:0;
+  box-shadow:0 18px 50px rgba(10,14,30,.35);border-top:8px solid #ffb23e}
+.lf-card.kanan{right:64px}.lf-card.kiri{left:64px;top:170px}
+.lf-card-j{color:#ffb23e;font-weight:860;font-size:27px;letter-spacing:.11em;text-transform:uppercase;margin-bottom:20px}
+.lf-card-b{display:flex;gap:18px;align-items:flex-start;margin-top:18px;opacity:0}
+.lf-card-b i{flex:none;width:18px;height:18px;border-radius:50%;background:#ffb23e;margin-top:16px}
+.lf-card-b p{margin:0;color:#fff;font-weight:700;font-size:39px;line-height:1.2;font-stretch:94%}
+.lf-title{position:absolute;inset:0;z-index:40;background:rgba(15,22,44,.8);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;opacity:0}
+.lf-t-no{color:#ffb23e;font-weight:860;font-size:46px;letter-spacing:.3em;text-transform:uppercase}
+.lf-t-j{color:#fff;font-weight:900;font-stretch:80%;font-size:210px;line-height:1;text-transform:uppercase;letter-spacing:-.02em;margin:14px 0 22px;text-shadow:0 12px 0 rgba(10,14,30,.4)}
+.lf-t-s{color:#FFF3DC;font-weight:640;font-size:48px}
+.lf-fade{position:absolute;inset:0;background:#0F1C33;z-index:60;opacity:0;pointer-events:none}

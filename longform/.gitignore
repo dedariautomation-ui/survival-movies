@@ -1,0 +1,4 @@
+# hasil antara long form (bisa dibuat ulang dengan naskah.py + render-bab.sh)
+build/
+vo/
+__pycache__/
