@@ -16,6 +16,8 @@
 - banjir
 - gas-bocor
 - kebakaran-rumah
+- tanah-longsor
+- tersengat-listrik
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
 ## Standar produksi
