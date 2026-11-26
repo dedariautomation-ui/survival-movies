@@ -18,6 +18,12 @@
 - kebakaran-rumah
 - tanah-longsor
 - tersengat-listrik
+- tsunami
+- angin-kencang
+- arus-balik-pantai
+- digigit-anjing
+- tersedak
+(Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
 ## Standar produksi

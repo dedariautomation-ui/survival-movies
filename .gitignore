@@ -6,3 +6,4 @@ contoh-suara/
 *.mp4
 !*_caption_viral.mp4
 .DS_Store
+.cek-final.jpg

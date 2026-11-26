@@ -1,0 +1,23 @@
+# Cara produksi satu episode (resep yang sudah teruji di Mac ini)
+
+Semua perintah dijalankan dengan `export PATH="$HOME/.local/node/bin:$HOME/.local/render-tools/node_modules/ffmpeg-static:$PATH"`.
+Templat = episode terbaru yang lengkap (`tanah-longsor/` atau `tersengat-listrik/`); baca `longsor.js`, `blocks.json`, `sfx.mjs`, `build.py` di sana sebelum menulis.
+
+1. **Riset** 1–2 pencarian web: langkah resmi/umum + (kalau ada) satu fakta lokal Bali/Indonesia. Catat klaim yang tidak bersumber untuk laporan. Jangan mengarang angka.
+2. **Naskah VO** 7 paragraf bahasa lisan (pola: 1 situasi + "…? Jangan dulu." · 2–6 langkah · 7 fakta + "Ingat urutannya: …"). Total ±50–60 detik. Hindari fragmen dramatis beruntun dan "bukan X, tapi Y".
+3. **VO**: salin `buat-vo.sh` dari templat, ganti isi `L=( … )` dan judul, jalankan `bash buat-vo.sh` (edge-tts Thalita, +6%, +8Hz). Ukur jeda: `ffmpeg -i vo-0N.mp3 -af silencedetect=noise=-40dB:d=0.2 -f null -`.
+4. **Timing**: paragraf 1 mulai 0,3. `T[k+1] = awal_k + akhir_ucapan_k + 0,45`; `DUR = T[6] + akhir_ucapan_7 + 1,2`.
+5. **Adegan** `<slug>.js` = blok perkakas dari `gas-bocor/gas.js` (awal file sampai sebelum `/* dapur pagi`) + adegan baru + koreografi `A(k, detik)`. 7 panggung, tokoh bapak kaus teal, teks hanya diegetik, panggung 7 = layar ponsel (fakta, lalu 4 kartu urutan), terakhir kembali ke adegan awal (loop).
+   - Pakai `svgOrigin` (bukan `transformOrigin`) untuk `gsap.set` pada scene yang masih tersembunyi.
+   - Subjek penting di zona aman: layar x 65–888, y 288–1248. Konten layar ponsel di y dunia ≤ ~1110 (kamera 540,940,1.32) supaya tidak tertimpa caption.
+6. **build.py**: salin dari templat; ganti nama file js, `DUR=`, judul. `python3 build.py --novo` untuk cek tanpa audio.
+7. **Cek visual**: `cd ~/.local/render-tools && node snap.mjs <abs>/index.html <dir_cuplikan> t1 t2 …` (env `Q="clean=1&safe=1"` atau `Q="clean=1"`), lalu `python3 sheet.py <dir_cuplikan> <out.jpg>` dan LIHAT gambarnya. Perbaiki yang terpotong/tumpang tindih.
+8. **SFX**: salin `sfx.mjs`, ganti `DUR` dan bagian `// --- event episode`, `node sfx.mjs`.
+9. **Audio**: `~/.local/render-tools/mix-audio.sh <abs_ep> T1 T2 T3 T4 T5 T6 DUR`.
+10. **Caption** `blocks.json`: 2–3 baris per blok, hanya kata penting, waktu kata = awal segmen + proporsi huruf; `end` ≥ kata terakhir + 0,5. Lalu `python3 build.py`.
+11. **Render** (WAJIB di latar belakang, >5 menit, antre otomatis): `~/.local/render-tools/render-episode.sh <abs_ep> <slug>-<durasi>dtk_caption_viral.mp4 <folder_salinan>`.
+    Skrip ini memverifikasi jumlah frame, panjang trek audio, level suara di awal/tengah/akhir, dan membuat `.cek-final.jpg`. LIHAT lembar kontak itu sebelum menyatakan selesai.
+12. **Teks posting** `<slug>.txt` di folder salinan: TikTok (hook pertanyaan, 2–3 kalimat, 6 hashtag termasuk #ModeBertahan), Shorts (judul ≤100 karakter + #shorts, deskripsi poin), komentar yang disematkan. Jangan masukkan fakta yang belum bersumber.
+13. Perbarui `claude/DAFTAR-TOPIK.md` dan daftar episode di `claude/INSTRUKSI-PROJECT.md`, lalu `git add -A && git commit` (tanpa push).
+
+Pelajaran: jangan pakai `-shortest` saat encode; jalur file harus absolut; scratchpad bisa terhapus antar hari.
