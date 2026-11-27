@@ -23,6 +23,11 @@
 - arus-balik-pantai
 - digigit-anjing
 - tersedak
+- gunung-meletus
+- tersambar-petir
+- minyak-goreng-terbakar
+- luka-bakar
+- digigit-ular
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
