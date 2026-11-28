@@ -2,8 +2,7 @@
 *.wav
 *.mp3
 contoh-suara/
-# render antara; yang disimpan hanya *_caption_viral.mp4
+# semua video tidak masuk git (terlalu besar); MP4 jadi ada di folder episode dan ~/Documents/tiktok-survivals/
 *.mp4
-!*_caption_viral.mp4
 .DS_Store
 .cek-final.jpg

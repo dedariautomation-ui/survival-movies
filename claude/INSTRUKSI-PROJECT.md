@@ -28,6 +28,11 @@
 - minyak-goreng-terbakar
 - luka-bakar
 - digigit-ular
+- mobil-terendam-banjir
+- terjebak-lift
+- rem-blong
+- pingsan
+- mimisan-dan-luka-berdarah
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 

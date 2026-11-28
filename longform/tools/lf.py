@@ -168,6 +168,8 @@ def rakit_bab(cfg, proj, zk=0.8, fy=560):
     js, n = re.subn(r'const T=\[[^\]]*\];', 'const T=' + json.dumps(Tn) + ';', js, count=1); assert n == 1
     warp = f'const RATIO={json.dumps(ratio)},OFF={json.dumps(OFFn)},A=(k,s)=>OFF[k]+(s<0?s:s*RATIO[k]);'
     js2, n = re.subn(r'const OFF=\[[^;]*?\],A=\(k,s\)=>OFF\[k\]\+s;', warp, js)
+    if n == 0 and 'const A=(k,s)=>T[k]+s;' in js:    # tas-siaga: A sudah ada, tanpa OFF
+        js2 = js.replace('const A=(k,s)=>T[k]+s;', warp.replace(f'OFF={json.dumps(OFFn)}', 'OFF=T')); n = 1
     if n == 0:    # episode lama: beat ditulis T[k]+detik
         js2 = re.sub(r'T\[(\d)\]([+-][\d.]+)', lambda mm: f'A({mm.group(1)},{mm.group(2).lstrip("+")})', js)
         js2 = js2.replace('const T=' + json.dumps(Tn) + ';', 'const T=' + json.dumps(Tn) + ';' + warp.replace(f'OFF={json.dumps(OFFn)}', 'OFF=T'), 1)
