@@ -21,3 +21,5 @@ Templat = episode terbaru yang lengkap (`tanah-longsor/` atau `tersengat-listrik
 13. Perbarui `claude/DAFTAR-TOPIK.md` dan daftar episode di `claude/INSTRUKSI-PROJECT.md`, lalu `git add -A && git commit` (tanpa push).
 
 Pelajaran: jangan pakai `-shortest` saat encode; jalur file harus absolut; scratchpad bisa terhapus antar hari.
+MP4 tidak masuk git (`.gitignore` mengabaikan `*.mp4`); MP4 jadi tetap ada di folder episode dan di `~/Documents/tiktok-survivals/<tanggal>/`.
+Jangan pernah menulis ulang riwayat git (filter-branch, rebase, reset --hard) dan jangan menghapus file dari folder kerja lewat git.
