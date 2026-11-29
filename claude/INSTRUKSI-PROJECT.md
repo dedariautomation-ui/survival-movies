@@ -38,6 +38,11 @@
 - tersesat-di-gunung
 - hipotermia
 - keracunan-makanan
+- kecelakaan-motor
+- ban-pecah-di-tol
+- kebakaran-hutan-dan-asap
+- anak-hilang-di-keramaian
+- desak-desakan-kerumunan
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
