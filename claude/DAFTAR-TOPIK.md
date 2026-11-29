@@ -12,21 +12,21 @@ Slug = nama folder episode.
 - gunung-meletus, tersambar-petir, minyak-goreng-terbakar, luka-bakar, digigit-ular (2026-11-27)
 - mobil-terendam-banjir, terjebak-lift, rem-blong, pingsan, mimisan-dan-luka-berdarah (2026-11-28)
 - sengatan-ubur-ubur, heatstroke, tersesat-di-gunung, hipotermia (2026-11-29)
+- keracunan-makanan (2026-11-29, batch server)
 
 ## Antrean
-1. keracunan-makanan
-2. kecelakaan-motor — menolong korban kecelakaan
-3. ban-pecah-di-tol
-4. kebakaran-hutan-dan-asap
-5. anak-hilang-di-keramaian
-6. desak-desakan-kerumunan — selamat dari crowd crush
-7. hp-hilang — amankan akun dan m-banking (sudut bankir)
-8. penipuan-online — telanjur transfer ke penipu (sudut bankir)
-9. kartu-atm-tertelan (sudut bankir)
-10. air-pam-mati — bertahan tanpa air bersih 3 hari
-11. demam-berdarah — tanda bahaya DBD
-12. tenggelam — menolong orang tenggelam tanpa ikut tenggelam
-13. kapal-tenggelam — pelampung dan evakuasi feri
-14. serangan-jantung — tanda dan pertolongan pertama
-15. stroke — kenali tanda SeGeRa Ke RS
-16. kejang — menolong orang kejang
+1. kecelakaan-motor — menolong korban kecelakaan
+2. ban-pecah-di-tol
+3. kebakaran-hutan-dan-asap
+4. anak-hilang-di-keramaian
+5. desak-desakan-kerumunan — selamat dari crowd crush
+6. hp-hilang — amankan akun dan m-banking (sudut bankir)
+7. penipuan-online — telanjur transfer ke penipu (sudut bankir)
+8. kartu-atm-tertelan (sudut bankir)
+9. air-pam-mati — bertahan tanpa air bersih 3 hari
+10. demam-berdarah — tanda bahaya DBD
+11. tenggelam — menolong orang tenggelam tanpa ikut tenggelam
+12. kapal-tenggelam — pelampung dan evakuasi feri
+13. serangan-jantung — tanda dan pertolongan pertama
+14. stroke — kenali tanda SeGeRa Ke RS
+15. kejang — menolong orang kejang

@@ -37,6 +37,7 @@
 - heatstroke
 - tersesat-di-gunung
 - hipotermia
+- keracunan-makanan
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
