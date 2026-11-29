@@ -63,4 +63,4 @@
 
 ## Catatan lain
 - Produksi harian 5 video berjalan otomatis di server (cron 06.00 WITA, `~/.local/produksi-harian/jalankan.sh`). Hasil: `~/tiktok-survivals/<tanggal>/` di server; Eka mengunduhnya sendiri.
-- Server membuat commit sendiri. Sebelum menyunting di Mac atau tablet, tarik dulu: `git pull vps main`.
+- Server membuat commit sendiri lalu mendorongnya ke GitHub (`github.com/dedariautomation-ui/survival-movies`, privat). Sebelum menyunting di Mac, tarik dulu: `git pull vps main`; di tablet: `git pull`.
