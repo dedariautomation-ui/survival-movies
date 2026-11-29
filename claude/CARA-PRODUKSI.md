@@ -1,4 +1,6 @@
-# Cara produksi satu episode (resep yang sudah teruji di Mac ini)
+# Cara produksi satu episode (resep yang sudah teruji di Mac dan server)
+
+Sejak 2026-11-29 produksi harian berjalan di server (`~/projects/survival-series`). Alat dan skrip di server ada di jalur yang sama dengan Mac (`~/.local/node/bin`, `~/.local/render-tools/`). Folder salinan hasil: server `~/tiktok-survivals/<tanggal>/`, Mac `~/Documents/tiktok-survivals/<tanggal>/`.
 
 Semua perintah dijalankan dengan `export PATH="$HOME/.local/node/bin:$HOME/.local/render-tools/node_modules/ffmpeg-static:$PATH"`.
 Templat = episode terbaru yang lengkap (`tanah-longsor/` atau `tersengat-listrik/`); baca `longsor.js`, `blocks.json`, `sfx.mjs`, `build.py` di sana sebelum menulis.
@@ -21,5 +23,5 @@ Templat = episode terbaru yang lengkap (`tanah-longsor/` atau `tersengat-listrik
 13. Perbarui `claude/DAFTAR-TOPIK.md` dan daftar episode di `claude/INSTRUKSI-PROJECT.md`, lalu `git add -A && git commit` (tanpa push).
 
 Pelajaran: jangan pakai `-shortest` saat encode; jalur file harus absolut; scratchpad bisa terhapus antar hari.
-MP4 tidak masuk git (`.gitignore` mengabaikan `*.mp4`); MP4 jadi tetap ada di folder episode dan di `~/Documents/tiktok-survivals/<tanggal>/`.
+MP4 tidak masuk git (`.gitignore` mengabaikan `*.mp4`); MP4 jadi tetap ada di folder episode dan di folder salinan (server `~/tiktok-survivals/<tanggal>/`, Mac `~/Documents/tiktok-survivals/<tanggal>/`).
 Jangan pernah menulis ulang riwayat git (filter-branch, rebase, reset --hard) dan jangan menghapus file dari folder kerja lewat git.

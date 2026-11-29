@@ -33,6 +33,10 @@
 - rem-blong
 - pingsan
 - mimisan-dan-luka-berdarah
+- sengatan-ubur-ubur
+- heatstroke
+- tersesat-di-gunung
+- hipotermia
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
@@ -54,7 +58,8 @@
 ## Kerja dari tablet (Termux)
 - Repo ini di-clone dari GitHub; file audio (`*.mp3`, `*.wav`) tidak ikut, buat ulang dengan `bash buat-vo.sh` dan `node sfx.mjs`.
 - Di Termux bisa: menyunting naskah, kode adegan (`<topik>.js`), `blocks.json`, membuat VO, dan menjalankan `python3 build.py`.
-- Render MP4 butuh Chrome headless (puppeteer), jadi dilakukan di Mac.
+- Render MP4 butuh Chrome headless (puppeteer), jadi dilakukan di server atau Mac, bukan di Termux.
 
 ## Catatan lain
-- 
+- Produksi harian 5 video berjalan otomatis di server (cron 06.00 WITA, `~/.local/produksi-harian/jalankan.sh`). Hasil: `~/tiktok-survivals/<tanggal>/` di server; Eka mengunduhnya sendiri.
+- Server membuat commit sendiri. Sebelum menyunting di Mac atau tablet, tarik dulu: `git pull vps main`.
