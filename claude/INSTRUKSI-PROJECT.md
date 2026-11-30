@@ -64,6 +64,7 @@
 ## Kerja dari tablet (Termux)
 - Repo ini di-clone dari GitHub; file audio (`*.mp3`, `*.wav`) tidak ikut, buat ulang dengan `bash buat-vo.sh` dan `node sfx.mjs`.
 - Di Termux bisa: menyunting naskah, kode adegan (`<topik>.js`), `blocks.json`, membuat VO, dan menjalankan `python3 build.py`.
+- Mencampur VO+SFX jadi `vo-sfx.mp3` butuh `mix-audio.sh` (ada di server/Mac, belum di repo), jadi di Termux `python3 build.py` akan berhenti dengan pesan "vo-sfx.mp3 tidak ada" dan `index.html` tetap aman. Untuk cek adegan pakai `python3 build.py --novo`, tapi hasilnya bisu: jangan commit/push `index.html` hasil `--novo` (`git checkout -- <topik>/index.html` untuk mengembalikannya).
 - Render MP4 butuh Chrome headless (puppeteer), jadi dilakukan di server atau Mac, bukan di Termux.
 
 ## Catatan lain

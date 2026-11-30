@@ -16,7 +16,10 @@ js=head+'\n'+open('mimisan.js').read()+'\n/* ================= CAPTION KATA PENT
 out=src[:m[2].start(2)]+js+src[m[2].end(2):]
 out=re.sub(r'<title>.*?</title>','<title>Mimisan dan Luka Berdarah — Mode Bertahan</title>',out)
 out=out.replace('45 dtk, 7 panggung','56 dtk, 7 panggung')
-audio='vo-sfx.mp3' if os.path.exists('vo-sfx.mp3') and '--novo' not in sys.argv else None
+if '--novo' in sys.argv: audio=None
+elif os.path.exists('vo-sfx.mp3'): audio='vo-sfx.mp3'
+else: sys.exit('BERHENTI: vo-sfx.mp3 tidak ada, index.html TIDAK diubah (supaya audio lama tidak hilang).\n'
+              'Buat audionya dulu (bash buat-vo.sh, node sfx.mjs, mix-audio.sh) atau pakai --novo untuk cek tanpa suara.')
 s0=out.index('<audio id="vo" src="'); s1=out.index('"',s0+len('<audio id="vo" src="'))
 data=('data:audio/mpeg;base64,'+base64.b64encode(open(audio,'rb').read()).decode()) if audio else ''
 out=out[:s0]+'<audio id="vo" src="'+data+out[s1:]
