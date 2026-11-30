@@ -25,3 +25,9 @@ Templat = episode terbaru yang lengkap (`tanah-longsor/` atau `tersengat-listrik
 Pelajaran: jangan pakai `-shortest` saat encode; jalur file harus absolut; scratchpad bisa terhapus antar hari.
 MP4 tidak masuk git (`.gitignore` mengabaikan `*.mp4`); MP4 jadi tetap ada di folder episode dan di folder salinan (server `~/tiktok-survivals/<tanggal>/`, Mac `~/Documents/tiktok-survivals/<tanggal>/`).
 Jangan pernah menulis ulang riwayat git (filter-branch, rebase, reset --hard) dan jangan menghapus file dari folder kerja lewat git.
+
+## Alat bantu (sejak 2026-12-01, opsional)
+Di server ada `~/.local/render-tools/bantu/` (salinan kerja di `/tmp/mb/`, yang bisa terhapus): `mkvo.sh` (buat `buat-vo.sh` + VO + cetak waktu tiap kata), `prep.py` (isi waktu kata otomatis ke adegan, SFX, dan `blocks.json`), `go.sh` (prep + SFX + mix + build + lembar cuplikan).
+Sumber ditulis di `/tmp/mb/<slug>/{scene.js,sfx.js,blocks.txt}` dengan penanda `@k:kata` (jadi `A(k,detik)`), `#k:kata` (angka detik), `#END` (akhir ucapan paragraf 7); contoh lima episode ada di `bantu/contoh-*`. Skrip memakai jalur `/tmp/mb`, jadi salin dulu isi `bantu/` ke sana.
+Hasilnya tetap file episode biasa dengan angka literal (`<nama>.js`, `sfx.mjs`, `blocks.json`, `build.py`), jadi bisa disunting tangan seperti episode lain.
+Pelajaran: jangan pakai penanda yang diawali `#E` selain `#END` (pernah merusak kode warna seperti `#E6D5AC`); benda penting taruh di atas y dunia ±1560 karena caption menutupi area lantai.

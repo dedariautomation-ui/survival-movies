@@ -14,15 +14,21 @@ Slug = nama folder episode.
 - sengatan-ubur-ubur, heatstroke, tersesat-di-gunung, hipotermia (2026-11-29)
 - keracunan-makanan (2026-11-29, batch server)
 - kecelakaan-motor, ban-pecah-di-tol, kebakaran-hutan-dan-asap, anak-hilang-di-keramaian, desak-desakan-kerumunan (2026-11-30, batch server)
+- hp-hilang, penipuan-online, kartu-atm-tertelan, air-pam-mati, demam-berdarah (2026-12-01, batch server)
 
 ## Antrean
-1. hp-hilang — amankan akun dan m-banking (sudut bankir)
-2. penipuan-online — telanjur transfer ke penipu (sudut bankir)
-3. kartu-atm-tertelan (sudut bankir)
-4. air-pam-mati — bertahan tanpa air bersih 3 hari
-5. demam-berdarah — tanda bahaya DBD
-6. tenggelam — menolong orang tenggelam tanpa ikut tenggelam
-7. kapal-tenggelam — pelampung dan evakuasi feri
-8. serangan-jantung — tanda dan pertolongan pertama
-9. stroke — kenali tanda SeGeRa Ke RS
-10. kejang — menolong orang kejang
+1. tenggelam — menolong orang tenggelam tanpa ikut tenggelam
+2. kapal-tenggelam — pelampung dan evakuasi feri
+3. serangan-jantung — tanda dan pertolongan pertama
+4. stroke — kenali tanda SeGeRa Ke RS
+5. kejang — menolong orang kejang
+6. patah-tulang — pertolongan pertama sebelum ke rumah sakit
+7. asma-kambuh — menolong orang yang serangan asma
+8. alergi-berat — reaksi alergi parah setelah makan atau disengat
+9. anak-menelan-benda-asing — koin atau baterai kancing tertelan
+10. keracunan-gas-genset — bahaya karbon monoksida di ruang tertutup
+11. bahan-kimia-kena-mata — cairan pembersih terciprat ke mata
+12. kebakaran-di-gedung-tinggi — evakuasi lewat tangga darurat
+13. pinjol-ilegal — telanjur terjerat pinjaman online ilegal (sudut bankir)
+14. data-pribadi-bocor — KTP dan data disalahgunakan (sudut bankir)
+15. dibegal-di-jalan — selamatkan diri saat dirampok di jalan
