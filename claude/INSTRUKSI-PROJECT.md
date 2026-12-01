@@ -48,6 +48,11 @@
 - kartu-atm-tertelan
 - air-pam-mati
 - demam-berdarah
+- tenggelam
+- kapal-tenggelam
+- serangan-jantung
+- stroke
+- kejang
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
