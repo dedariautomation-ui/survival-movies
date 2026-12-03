@@ -17,20 +17,16 @@ Slug = nama folder episode.
 - hp-hilang, penipuan-online, kartu-atm-tertelan, air-pam-mati, demam-berdarah (2026-12-01, batch server)
 - tenggelam, kapal-tenggelam, serangan-jantung, stroke, kejang (2026-12-02, batch server)
 - patah-tulang, asma-kambuh, alergi-berat, anak-menelan-benda-asing, keracunan-gas-genset (2026-12-03, batch server)
+- bahan-kimia-kena-mata, kebakaran-di-gedung-tinggi, pinjol-ilegal, data-pribadi-bocor, dibegal-di-jalan (2026-12-04, batch server)
 
 ## Antrean
-1. bahan-kimia-kena-mata — cairan pembersih terciprat ke mata
-2. kebakaran-di-gedung-tinggi — evakuasi lewat tangga darurat
-3. pinjol-ilegal — telanjur terjerat pinjaman online ilegal (sudut bankir)
-4. data-pribadi-bocor — KTP dan data disalahgunakan (sudut bankir)
-5. dibegal-di-jalan — selamatkan diri saat dirampok di jalan
-6. disengat-tawon — disengat tawon atau lebah dalam jumlah banyak
-7. anak-terkunci-di-mobil — anak tertinggal di mobil yang panas
-8. anak-menelan-obat — anak tidak sengaja menelan obat atau cairan pembersih
-9. keseleo-dan-terkilir — pertolongan pertama cedera sendi
-10. rekening-dibobol — saldo berkurang tanpa transaksi (sudut bankir)
-11. tertusuk-paku — luka tusuk benda berkarat dan risiko tetanus
-12. gigi-copot — gigi lepas karena benturan
-13. kesetrum-saat-banjir — listrik rumah saat air mulai masuk
-14. gula-darah-turun — menolong orang hipoglikemia
-15. jatuh-dari-tangga — menolong orang jatuh dari ketinggian
+1. disengat-tawon — disengat tawon atau lebah dalam jumlah banyak
+2. anak-terkunci-di-mobil — anak tertinggal di mobil yang panas
+3. anak-menelan-obat — anak tidak sengaja menelan obat atau cairan pembersih
+4. keseleo-dan-terkilir — pertolongan pertama cedera sendi
+5. rekening-dibobol — saldo berkurang tanpa transaksi (sudut bankir)
+6. tertusuk-paku — luka tusuk benda berkarat dan risiko tetanus
+7. gigi-copot — gigi lepas karena benturan
+8. kesetrum-saat-banjir — listrik rumah saat air mulai masuk
+9. gula-darah-turun — menolong orang hipoglikemia
+10. jatuh-dari-tangga — menolong orang jatuh dari ketinggian
