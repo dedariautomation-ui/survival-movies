@@ -63,6 +63,11 @@
 - pinjol-ilegal
 - data-pribadi-bocor
 - dibegal-di-jalan
+- disengat-tawon
+- anak-terkunci-di-mobil
+- anak-menelan-obat
+- keseleo-dan-terkilir
+- rekening-dibobol
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 

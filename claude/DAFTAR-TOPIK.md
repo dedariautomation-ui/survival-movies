@@ -18,15 +18,21 @@ Slug = nama folder episode.
 - tenggelam, kapal-tenggelam, serangan-jantung, stroke, kejang (2026-12-02, batch server)
 - patah-tulang, asma-kambuh, alergi-berat, anak-menelan-benda-asing, keracunan-gas-genset (2026-12-03, batch server)
 - bahan-kimia-kena-mata, kebakaran-di-gedung-tinggi, pinjol-ilegal, data-pribadi-bocor, dibegal-di-jalan (2026-12-04, batch server)
+- disengat-tawon, anak-terkunci-di-mobil, anak-menelan-obat, keseleo-dan-terkilir, rekening-dibobol (2026-12-05, batch server)
 
 ## Antrean
-1. disengat-tawon — disengat tawon atau lebah dalam jumlah banyak
-2. anak-terkunci-di-mobil — anak tertinggal di mobil yang panas
-3. anak-menelan-obat — anak tidak sengaja menelan obat atau cairan pembersih
-4. keseleo-dan-terkilir — pertolongan pertama cedera sendi
-5. rekening-dibobol — saldo berkurang tanpa transaksi (sudut bankir)
-6. tertusuk-paku — luka tusuk benda berkarat dan risiko tetanus
-7. gigi-copot — gigi lepas karena benturan
-8. kesetrum-saat-banjir — listrik rumah saat air mulai masuk
-9. gula-darah-turun — menolong orang hipoglikemia
-10. jatuh-dari-tangga — menolong orang jatuh dari ketinggian
+1. tertusuk-paku — luka tusuk benda berkarat dan risiko tetanus
+2. gigi-copot — gigi lepas karena benturan
+3. kesetrum-saat-banjir — listrik rumah saat air mulai masuk
+4. gula-darah-turun — menolong orang hipoglikemia
+5. jatuh-dari-tangga — menolong orang jatuh dari ketinggian
+6. kemasukan-benda-di-telinga — serangga atau benda kecil masuk telinga
+7. mata-kelilipan — benda asing (debu, serpihan) di mata
+8. digigit-lipan — sengatan lipan atau kelabang
+9. serangan-panik — menolong diri sendiri atau orang lain saat serangan panik
+10. salah-transfer — uang terkirim ke rekening yang salah (sudut bankir)
+11. dompet-hilang — KTP dan kartu-kartu hilang sekaligus
+12. mobil-terbakar-di-jalan — asap atau api dari kap mesin saat berkendara
+13. diare-dan-dehidrasi — diare berat dan tanda kekurangan cairan
+14. kabel-listrik-putus — kabel listrik jatuh di jalan atau halaman
+15. ular-masuk-rumah — menemukan ular di dalam rumah
