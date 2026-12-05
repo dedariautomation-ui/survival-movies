@@ -68,6 +68,11 @@
 - anak-menelan-obat
 - keseleo-dan-terkilir
 - rekening-dibobol
+- tertusuk-paku
+- gigi-copot
+- kesetrum-saat-banjir
+- gula-darah-turun
+- jatuh-dari-tangga
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 

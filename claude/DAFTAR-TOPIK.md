@@ -19,20 +19,16 @@ Slug = nama folder episode.
 - patah-tulang, asma-kambuh, alergi-berat, anak-menelan-benda-asing, keracunan-gas-genset (2026-12-03, batch server)
 - bahan-kimia-kena-mata, kebakaran-di-gedung-tinggi, pinjol-ilegal, data-pribadi-bocor, dibegal-di-jalan (2026-12-04, batch server)
 - disengat-tawon, anak-terkunci-di-mobil, anak-menelan-obat, keseleo-dan-terkilir, rekening-dibobol (2026-12-05, batch server)
+- tertusuk-paku, gigi-copot, kesetrum-saat-banjir, gula-darah-turun, jatuh-dari-tangga (2026-12-06, batch server)
 
 ## Antrean
-1. tertusuk-paku — luka tusuk benda berkarat dan risiko tetanus
-2. gigi-copot — gigi lepas karena benturan
-3. kesetrum-saat-banjir — listrik rumah saat air mulai masuk
-4. gula-darah-turun — menolong orang hipoglikemia
-5. jatuh-dari-tangga — menolong orang jatuh dari ketinggian
-6. kemasukan-benda-di-telinga — serangga atau benda kecil masuk telinga
-7. mata-kelilipan — benda asing (debu, serpihan) di mata
-8. digigit-lipan — sengatan lipan atau kelabang
-9. serangan-panik — menolong diri sendiri atau orang lain saat serangan panik
-10. salah-transfer — uang terkirim ke rekening yang salah (sudut bankir)
-11. dompet-hilang — KTP dan kartu-kartu hilang sekaligus
-12. mobil-terbakar-di-jalan — asap atau api dari kap mesin saat berkendara
-13. diare-dan-dehidrasi — diare berat dan tanda kekurangan cairan
-14. kabel-listrik-putus — kabel listrik jatuh di jalan atau halaman
-15. ular-masuk-rumah — menemukan ular di dalam rumah
+1. kemasukan-benda-di-telinga — serangga atau benda kecil masuk telinga
+2. mata-kelilipan — benda asing (debu, serpihan) di mata
+3. digigit-lipan — sengatan lipan atau kelabang
+4. serangan-panik — menolong diri sendiri atau orang lain saat serangan panik
+5. salah-transfer — uang terkirim ke rekening yang salah (sudut bankir)
+6. dompet-hilang — KTP dan kartu-kartu hilang sekaligus
+7. mobil-terbakar-di-jalan — asap atau api dari kap mesin saat berkendara
+8. diare-dan-dehidrasi — diare berat dan tanda kekurangan cairan
+9. kabel-listrik-putus — kabel listrik jatuh di jalan atau halaman
+10. ular-masuk-rumah — menemukan ular di dalam rumah
