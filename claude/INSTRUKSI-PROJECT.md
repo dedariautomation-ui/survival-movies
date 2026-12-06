@@ -73,6 +73,11 @@
 - kesetrum-saat-banjir
 - gula-darah-turun
 - jatuh-dari-tangga
+- kemasukan-benda-di-telinga
+- mata-kelilipan
+- digigit-lipan
+- serangan-panik
+- salah-transfer
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
