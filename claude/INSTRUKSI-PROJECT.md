@@ -78,6 +78,11 @@
 - digigit-lipan
 - serangan-panik
 - salah-transfer
+- dompet-hilang
+- mobil-terbakar-di-jalan
+- diare-dan-dehidrasi
+- kabel-listrik-putus
+- ular-masuk-rumah
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
