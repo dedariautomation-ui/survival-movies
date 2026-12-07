@@ -1,0 +1,14 @@
+{
+  "_catatan": "Salin ke ~/.config/mode-bertahan/publikasi.json di server lalu isi id akun dari: python3 unggah.py akun. Kunci API TIDAK ditulis di sini (pakai BLOTATO_API_KEY).",
+  "folder_hasil": "~/tiktok-survivals",
+  "zona_waktu": "Asia/Makassar",
+  "jam_posting": ["08:00", "12:30", "17:00", "20:00", "22:00"],
+  "jeda_tambahan_menit": 90,
+  "platform_aktif": ["tiktok", "youtube", "instagram", "facebook"],
+  "akun": {
+    "tiktok":    {"accountId": "<id>", "privacyLevel": "PUBLIC_TO_EVERYONE", "isAiGenerated": true},
+    "youtube":   {"accountId": "<id>", "privacyStatus": "public", "shouldNotifySubscribers": true, "isMadeForKids": false, "containsSyntheticMedia": false},
+    "instagram": {"accountId": "<id>", "isAiGenerated": true, "komentar_pertama": true},
+    "facebook":  {"accountId": "<id>", "pageId": "<pageId>", "isAiGenerated": true, "komentar_pertama": true}
+  }
+}

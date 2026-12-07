@@ -104,4 +104,5 @@
 
 ## Catatan lain
 - Produksi harian 5 video berjalan otomatis di server (cron 06.00 WITA, `~/.local/produksi-harian/jalankan.sh`). Hasil: `~/tiktok-survivals/<tanggal>/` di server; Eka mengunduhnya sendiri.
+- Publikasi ke TikTok/YouTube/IG/FB lewat Hermes + Blotato dengan persetujuan Eka di Telegram: lihat `publikasi/README.md`. Jangan pernah menjalankan `publikasi/unggah.py setujui` tanpa persetujuan Eka.
 - Server membuat commit sendiri lalu mendorongnya ke GitHub (`github.com/dedariautomation-ui/survival-movies`, privat). Sebelum menyunting di Mac, tarik dulu: `git pull vps main`; di tablet: `git pull`.

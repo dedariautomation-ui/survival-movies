@@ -6,3 +6,6 @@ contoh-suara/
 *.mp4
 .DS_Store
 .cek-final.jpg
+# konfigurasi publikasi lokal (berisi id akun)
+publikasi/config.json
+publikasi-status.json

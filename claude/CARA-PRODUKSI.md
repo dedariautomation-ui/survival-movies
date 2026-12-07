@@ -20,6 +20,7 @@ Templat = episode terbaru yang lengkap (`tanah-longsor/` atau `tersengat-listrik
 11. **Render** (WAJIB di latar belakang, >5 menit, antre otomatis): `~/.local/render-tools/render-episode.sh <abs_ep> <slug>-<durasi>dtk_caption_viral.mp4 <folder_salinan>`.
     Skrip ini memverifikasi jumlah frame, panjang trek audio, level suara di awal/tengah/akhir, dan membuat `.cek-final.jpg`. LIHAT lembar kontak itu sebelum menyatakan selesai.
 12. **Teks posting** `<slug>.txt` di folder salinan: TikTok (hook pertanyaan, 2–3 kalimat, 6 hashtag termasuk #ModeBertahan), Shorts (judul ≤100 karakter + #shorts, deskripsi poin), komentar yang disematkan. Jangan masukkan fakta yang belum bersumber.
+    Tulis juga `<slug>.posting.json` di folder salinan (dibaca `publikasi/unggah.py` untuk unggah otomatis), kunci: `tiktok`, `youtube_judul`, `youtube_deskripsi`, `komentar` (opsional `instagram`, `facebook`; kalau tidak ada dipakai teks `tiktok`). Isinya sama dengan `<slug>.txt`, tanpa label/judul bagian. Contoh di `publikasi/README.md`.
 13. Perbarui `claude/DAFTAR-TOPIK.md` dan daftar episode di `claude/INSTRUKSI-PROJECT.md`, lalu `git add -A && git commit` (tanpa push).
 
 Pelajaran: jangan pakai `-shortest` saat encode; jalur file harus absolut; scratchpad bisa terhapus antar hari.
