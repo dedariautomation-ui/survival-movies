@@ -83,6 +83,11 @@
 - diare-dan-dehidrasi
 - kabel-listrik-putus
 - ular-masuk-rumah
+- digigit-kucing
+- anak-demam-tinggi
+- disengat-kalajengking
+- terkunci-di-kamar-mandi
+- hp-jatuh-ke-air
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
