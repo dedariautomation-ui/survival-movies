@@ -4,6 +4,8 @@
   "zona_waktu": "Asia/Makassar",
   "jam_posting": ["08:00", "12:30", "17:00", "20:00", "22:00"],
   "jeda_tambahan_menit": 90,
+  "jumlah_harian": 5,
+  "tunggu_menit_stabil": 60,
   "platform_aktif": ["tiktok", "youtube", "instagram", "facebook"],
   "akun": {
     "tiktok":    {"accountId": "<id>", "privacyLevel": "PUBLIC_TO_EVERYONE", "isAiGenerated": true},

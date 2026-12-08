@@ -1,9 +1,11 @@
 # Publikasi otomatis (Hermes + Blotato)
 
+Pemasangan oleh Claude Code di server: ikuti `publikasi/PETUNJUK-SERVER.md`. Cek baca-saja kapan saja: `python3 publikasi/unggah.py cek`.
+
 Alur harian:
 
 1. **06.00 WITA**: server memproduksi 5 video seperti biasa.
-2. **07.00–13.30 WITA, tiap 30 menit**: Hermes menjalankan `unggah.py siapkan`. Kalau ada folder baru, video dan teksnya dikirim ke Telegram Eka.
+2. **07.00–18.30 WITA, tiap 30 menit**: Hermes menjalankan `unggah.py siapkan`. Kalau produksi hari itu sudah selesai (5 video, atau folder tidak berubah 60 menit), video dan teksnya dikirim ke Telegram Eka.
 3. Eka membalas:
    - `/mode-bertahan-publikasi OK semua`
    - `/mode-bertahan-publikasi OK 1,2,4` (video lain ditahan)
@@ -43,7 +45,7 @@ Tanpa persetujuan Eka, tidak ada yang diposting. Status per folder disimpan di `
    ```
 6. **Jadwal pengecekan**:
    ```
-   hermes cron create "*/30 7-13 * * *" --timezone Asia/Makassar --skill mode-bertahan-publikasi \
+   hermes cron create "*/30 7-18 * * *" --timezone Asia/Makassar --skill mode-bertahan-publikasi \
      --deliver telegram --name mode-bertahan-cek \
      "Jalankan Langkah A skill mode-bertahan-publikasi. Jangan pernah menjalankan setujui dari cron."
    ```

@@ -4,6 +4,7 @@
 Alur: siapkan (kirim ke Telegram untuk dicek) -> Eka menyetujui -> setujui (unggah + jadwalkan) -> status (cek hasil).
 
   python3 unggah.py akun                         # daftar akun Blotato + Page Facebook (untuk mengisi config)
+  python3 unggah.py cek [FOLDER]                 # hanya membaca: video & teks terbaca? produksi sudah selesai?
   python3 unggah.py siapkan [FOLDER] [--paksa]   # ringkasan + jalur MP4 untuk Telegram; "[SILENT]" kalau tidak ada yang baru
   python3 unggah.py tertunda                     # folder yang masih menunggu persetujuan
   python3 unggah.py setujui [FOLDER] [--hanya 1,2,4] [--uji] [--ulang]
@@ -42,6 +43,8 @@ def muat_config():
     c.setdefault('zona_waktu', 'Asia/Makassar')
     c.setdefault('jam_posting', ['08:00', '12:30', '17:00', '20:00', '22:00'])
     c.setdefault('jeda_tambahan_menit', 90)
+    c.setdefault('jumlah_harian', 5)
+    c.setdefault('tunggu_menit_stabil', 60)
     c.setdefault('platform_aktif', PLATFORM)
     return c
 
@@ -282,6 +285,37 @@ def cmd_akun(c, args):
     print(json.dumps(saran, indent=2))
 
 
+def folder_siap(c, folder, vids):
+    """Produksi dianggap selesai kalau jumlah video sudah penuh, atau folder tidak berubah selama tunggu_menit_stabil.
+    Selalu tunggu 3 menit setelah file terakhir berubah (MP4 bisa masih disalin)."""
+    terakhir = max(os.path.getmtime(p) for p in glob.glob(os.path.join(folder, '*')))
+    diam = (time.time() - terakhir) / 60
+    if diam < 3:
+        return False, f'file masih berubah {diam:.0f} menit lalu'
+    if len(vids) >= c['jumlah_harian']:
+        return True, ''
+    if diam >= c['tunggu_menit_stabil']:
+        return True, f'hanya {len(vids)} dari {c["jumlah_harian"]} video (produksi tidak lengkap)'
+    return False, f'baru {len(vids)} dari {c["jumlah_harian"]} video, menunggu produksi selesai'
+
+
+def cmd_cek(c, args):
+    """Hanya membaca: tidak mengubah status, tidak memanggil API."""
+    folder = pilih_folder(c, args.get('folder'))
+    vids = cari_video(folder)
+    siap, ket = folder_siap(c, folder, vids) if vids else (False, 'tidak ada MP4')
+    print(f'{folder}: {len(vids)} video, siap={siap} {ket}')
+    for i, v in enumerate(vids, 1):
+        try:
+            t = baca_teks(folder, v['slug'])
+            print(f"{i}. {v['slug']} OK ({os.path.getsize(v['file'])/1048576:.1f} MB)\n   TikTok: {t['tiktok'][:90]!r}\n   YouTube: {t['youtube_judul']!r}")
+        except Exception as e:
+            print(f"{i}. {v['slug']} TEKS BERMASALAH: {e}")
+    st = muat_status(folder)
+    if st.get('dikirim_ke_telegram'):
+        print('sudah dikirim ke Telegram:', st['dikirim_ke_telegram'])
+
+
 def cmd_siapkan(c, args):
     folder = pilih_folder(c, args.get('folder'))
     st = muat_status(folder)
@@ -290,8 +324,13 @@ def cmd_siapkan(c, args):
         print('[SILENT]'); print(f'(tidak ada MP4 di {folder})', file=sys.stderr); return
     if st.get('dikirim_ke_telegram') and not args.get('paksa'):
         print('[SILENT]'); print('(folder ini sudah pernah dikirim; pakai --paksa untuk kirim ulang)', file=sys.stderr); return
+    siap, ket = folder_siap(c, folder, vids)
+    if not siap and not args.get('paksa'):
+        print('[SILENT]'); print(f'({ket})', file=sys.stderr); return
     tanggal = os.path.basename(folder)
     baris = [f'🎬 Mode Bertahan {tanggal}: {len(vids)} video siap diunggah ke {", ".join(c["platform_aktif"])}.', '']
+    if ket:
+        baris.insert(1, f'⚠️ {ket}')
     media = []
     for i, v in enumerate(vids, 1):
         ent = st['video'].setdefault(v['slug'], {'status': 'menunggu'})
@@ -442,7 +481,7 @@ def parse(argv):
 if __name__ == '__main__':
     args = parse(sys.argv[1:])
     c = muat_config()
-    f = {'akun': cmd_akun, 'siapkan': cmd_siapkan, 'tertunda': cmd_tertunda,
+    f = {'akun': cmd_akun, 'cek': cmd_cek, 'siapkan': cmd_siapkan, 'tertunda': cmd_tertunda,
          'setujui': cmd_setujui, 'status': cmd_status}.get(args['cmd'])
     if not f:
         sys.exit(f"perintah tidak dikenal: {args['cmd']} (pakai --help)")
