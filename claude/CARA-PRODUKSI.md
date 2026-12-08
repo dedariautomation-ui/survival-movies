@@ -12,7 +12,7 @@ Templat = episode terbaru yang lengkap (`tanah-longsor/` atau `tersengat-listrik
 5. **Adegan** `<slug>.js` = blok perkakas dari `gas-bocor/gas.js` (awal file sampai sebelum `/* dapur pagi`) + adegan baru + koreografi `A(k, detik)`. 7 panggung, tokoh bapak kaus teal, teks hanya diegetik, panggung 7 = layar ponsel (fakta, lalu 4 kartu urutan), terakhir kembali ke adegan awal (loop).
    - Pakai `svgOrigin` (bukan `transformOrigin`) untuk `gsap.set` pada scene yang masih tersembunyi.
    - Subjek penting di zona aman: layar x 65–888, y 288–1248. Konten layar ponsel di y dunia ≤ ~1110 (kamera 540,940,1.32) supaya tidak tertimpa caption.
-6. **build.py**: salin dari templat; ganti nama file js, `DUR=`, judul. `python3 build.py --novo` untuk cek tanpa audio.
+6. **build.py**: salin dari templat; ganti nama file js, `DUR=`, judul. `python3 build.py --novo` untuk cek tanpa audio. Tanpa `--novo`, build.py berhenti kalau `vo-sfx.mp3` belum ada (index.html tidak disentuh); `index.html` hasil `--novo` bisu, jadi jangan di-commit sebelum `python3 build.py` biasa dijalankan ulang di langkah 10.
 7. **Cek visual**: `cd ~/.local/render-tools && node snap.mjs <abs>/index.html <dir_cuplikan> t1 t2 …` (env `Q="clean=1&safe=1"` atau `Q="clean=1"`), lalu `python3 sheet.py <dir_cuplikan> <out.jpg>` dan LIHAT gambarnya. Perbaiki yang terpotong/tumpang tindih.
 8. **SFX**: salin `sfx.mjs`, ganti `DUR` dan bagian `// --- event episode`, `node sfx.mjs`.
 9. **Audio**: `~/.local/render-tools/mix-audio.sh <abs_ep> T1 T2 T3 T4 T5 T6 DUR`.
@@ -20,6 +20,7 @@ Templat = episode terbaru yang lengkap (`tanah-longsor/` atau `tersengat-listrik
 11. **Render** (WAJIB di latar belakang, >5 menit, antre otomatis): `~/.local/render-tools/render-episode.sh <abs_ep> <slug>-<durasi>dtk_caption_viral.mp4 <folder_salinan>`.
     Skrip ini memverifikasi jumlah frame, panjang trek audio, level suara di awal/tengah/akhir, dan membuat `.cek-final.jpg`. LIHAT lembar kontak itu sebelum menyatakan selesai.
 12. **Teks posting** `<slug>.txt` di folder salinan: TikTok (hook pertanyaan, 2–3 kalimat, 6 hashtag termasuk #ModeBertahan), Shorts (judul ≤100 karakter + #shorts, deskripsi poin), komentar yang disematkan. Jangan masukkan fakta yang belum bersumber.
+    Tulis juga `<slug>.posting.json` di folder salinan (dibaca `publikasi/unggah.py` untuk unggah otomatis), kunci: `tiktok`, `youtube_judul`, `youtube_deskripsi`, `komentar` (opsional `instagram`, `facebook`; kalau tidak ada dipakai teks `tiktok`). Isinya sama dengan `<slug>.txt`, tanpa label/judul bagian. Contoh di `publikasi/README.md`.
 13. Perbarui `claude/DAFTAR-TOPIK.md` dan daftar episode di `claude/INSTRUKSI-PROJECT.md`, lalu `git add -A && git commit` (tanpa push).
 
 Pelajaran: jangan pakai `-shortest` saat encode; jalur file harus absolut; scratchpad bisa terhapus antar hari.
