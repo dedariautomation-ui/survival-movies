@@ -145,7 +145,7 @@ def baca_teks(folder, slug):
         bag, cur = {}, None
         for baris in open(pt, encoding='utf-8').read().splitlines():
             b = baris.strip()
-            kepala = b.startswith('#') or b.endswith(':') or (b.isupper() and len(b) < 40) or re.match(r'^\*\*.+\*\*:?$', b)
+            kepala = b.startswith('#') or b.startswith('==') or b.endswith(':') or (b.isupper() and len(b) < 40) or re.match(r'^\*\*.+\*\*:?$', b)
             low = b.lower()
             if kepala and len(b) <= 60:
                 if 'tiktok' in low: cur = 'tiktok'; continue
