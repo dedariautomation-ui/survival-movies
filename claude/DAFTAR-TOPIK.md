@@ -23,20 +23,16 @@ Slug = nama folder episode.
 - kemasukan-benda-di-telinga, mata-kelilipan, digigit-lipan, serangan-panik, salah-transfer (2026-12-07, batch server)
 - dompet-hilang, mobil-terbakar-di-jalan, diare-dan-dehidrasi, kabel-listrik-putus, ular-masuk-rumah (2026-12-08, batch server)
 - digigit-kucing, anak-demam-tinggi, disengat-kalajengking, terkunci-di-kamar-mandi, hp-jatuh-ke-air (2026-12-09, batch server)
+- korsleting-listrik, pohon-tumbang-di-jalan, kram-saat-berenang, paspor-hilang, motor-mogok-di-jalan-sepi (2026-12-10, batch server)
 
 ## Antrean
-1. korsleting-listrik — stopkontak berasap atau percikan api
-2. pohon-tumbang-di-jalan — pohon tumbang saat berkendara
-3. kram-saat-berenang — kram otot di air
-4. paspor-hilang — paspor hilang saat bepergian
-5. motor-mogok-di-jalan-sepi — motor mogok malam hari di jalan sepi
-6. digigit-monyet — gigitan atau cakaran monyet di tempat wisata
-7. jari-terjepit-pintu — jari terjepit pintu atau laci
-8. kehabisan-bensin-di-jalan — kendaraan kehabisan bensin di tengah jalan
-9. terkunci-di-luar-rumah — kunci rumah tertinggal di dalam
-10. lansia-jatuh-di-kamar-mandi — orang tua terpeleset di kamar mandi
-11. kepala-terbentur — kepala terbentur keras (anak atau dewasa)
-12. sakit-gigi-tengah-malam — sakit gigi hebat di malam hari
-13. mabuk-laut — mual dan pusing di kapal
-14. rumah-kemalingan — pulang dan mendapati rumah dibobol maling
-15. kebakaran-sampah-dan-ilalang — api dari bakar sampah merambat
+1. digigit-monyet — gigitan atau cakaran monyet di tempat wisata
+2. jari-terjepit-pintu — jari terjepit pintu atau laci
+3. kehabisan-bensin-di-jalan — kendaraan kehabisan bensin di tengah jalan
+4. terkunci-di-luar-rumah — kunci rumah tertinggal di dalam
+5. lansia-jatuh-di-kamar-mandi — orang tua terpeleset di kamar mandi
+6. kepala-terbentur — kepala terbentur keras (anak atau dewasa)
+7. sakit-gigi-tengah-malam — sakit gigi hebat di malam hari
+8. mabuk-laut — mual dan pusing di kapal
+9. rumah-kemalingan — pulang dan mendapati rumah dibobol maling
+10. kebakaran-sampah-dan-ilalang — api dari bakar sampah merambat

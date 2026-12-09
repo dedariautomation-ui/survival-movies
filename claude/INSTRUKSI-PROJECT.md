@@ -88,6 +88,11 @@
 - disengat-kalajengking
 - terkunci-di-kamar-mandi
 - hp-jatuh-ke-air
+- korsleting-listrik
+- pohon-tumbang-di-jalan
+- kram-saat-berenang
+- paspor-hilang
+- motor-mogok-di-jalan-sepi
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
