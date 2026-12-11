@@ -93,6 +93,11 @@
 - kram-saat-berenang
 - paspor-hilang
 - motor-mogok-di-jalan-sepi
+- digigit-monyet
+- jari-terjepit-pintu
+- kehabisan-bensin-di-jalan
+- terkunci-di-luar-rumah
+- lansia-jatuh-di-kamar-mandi
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 

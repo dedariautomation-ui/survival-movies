@@ -24,15 +24,22 @@ Slug = nama folder episode.
 - dompet-hilang, mobil-terbakar-di-jalan, diare-dan-dehidrasi, kabel-listrik-putus, ular-masuk-rumah (2026-12-08, batch server)
 - digigit-kucing, anak-demam-tinggi, disengat-kalajengking, terkunci-di-kamar-mandi, hp-jatuh-ke-air (2026-12-09, batch server)
 - korsleting-listrik, pohon-tumbang-di-jalan, kram-saat-berenang, paspor-hilang, motor-mogok-di-jalan-sepi (2026-12-10, batch server)
+- digigit-monyet, jari-terjepit-pintu, kehabisan-bensin-di-jalan, terkunci-di-luar-rumah, lansia-jatuh-di-kamar-mandi (2026-12-12, batch server)
 
 ## Antrean
-1. digigit-monyet — gigitan atau cakaran monyet di tempat wisata
-2. jari-terjepit-pintu — jari terjepit pintu atau laci
-3. kehabisan-bensin-di-jalan — kendaraan kehabisan bensin di tengah jalan
-4. terkunci-di-luar-rumah — kunci rumah tertinggal di dalam
-5. lansia-jatuh-di-kamar-mandi — orang tua terpeleset di kamar mandi
-6. kepala-terbentur — kepala terbentur keras (anak atau dewasa)
-7. sakit-gigi-tengah-malam — sakit gigi hebat di malam hari
-8. mabuk-laut — mual dan pusing di kapal
-9. rumah-kemalingan — pulang dan mendapati rumah dibobol maling
-10. kebakaran-sampah-dan-ilalang — api dari bakar sampah merambat
+1. kepala-terbentur — kepala terbentur keras (anak atau dewasa)
+2. sakit-gigi-tengah-malam — sakit gigi hebat di malam hari
+3. mabuk-laut — mual dan pusing di kapal
+4. rumah-kemalingan — pulang dan mendapati rumah dibobol maling
+5. kebakaran-sampah-dan-ilalang — api dari bakar sampah merambat
+6. tertelan-duri-ikan — duri ikan tersangkut di tenggorokan
+7. cincin-tersangkut-di-jari — cincin tidak bisa dilepas dan jari bengkak
+8. mengantuk-saat-menyetir — kantuk berat di perjalanan jauh
+9. kabut-tebal-saat-berkendara — jarak pandang tiba-tiba pendek
+10. akun-whatsapp-dibajak — akun diambil alih orang lain
+11. kecopetan-di-tempat-umum — sadar dompet atau ponsel dicopet
+12. kaca-pecah-di-lantai — gelas pecah berserakan, ada anak di rumah
+13. lem-super-menempel-di-kulit — jari lengket kena lem super
+14. asam-lambung-kambuh — perih ulu hati mendadak
+15. menerobos-genangan-dengan-motor — motor mati di genangan air
+16. atap-bocor-saat-hujan-deras — air menetes dekat lampu dan stopkontak
