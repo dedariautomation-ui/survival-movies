@@ -98,6 +98,11 @@
 - kehabisan-bensin-di-jalan
 - terkunci-di-luar-rumah
 - lansia-jatuh-di-kamar-mandi
+- kepala-terbentur
+- sakit-gigi-tengah-malam
+- mabuk-laut
+- rumah-kemalingan
+- kebakaran-sampah-dan-ilalang
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
