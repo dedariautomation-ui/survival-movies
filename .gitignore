@@ -9,3 +9,4 @@ contoh-suara/
 # konfigurasi publikasi lokal (berisi id akun)
 publikasi/config.json
 publikasi-status.json
+__pycache__/

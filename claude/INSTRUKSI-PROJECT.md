@@ -103,6 +103,11 @@
 - mabuk-laut
 - rumah-kemalingan
 - kebakaran-sampah-dan-ilalang
+- tertelan-duri-ikan
+- cincin-tersangkut-di-jari
+- mengantuk-saat-menyetir
+- kabut-tebal-saat-berkendara
+- akun-whatsapp-dibajak
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 

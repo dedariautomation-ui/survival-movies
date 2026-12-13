@@ -26,16 +26,23 @@ Slug = nama folder episode.
 - korsleting-listrik, pohon-tumbang-di-jalan, kram-saat-berenang, paspor-hilang, motor-mogok-di-jalan-sepi (2026-12-10, batch server)
 - digigit-monyet, jari-terjepit-pintu, kehabisan-bensin-di-jalan, terkunci-di-luar-rumah, lansia-jatuh-di-kamar-mandi (2026-12-12, batch server)
 - kepala-terbentur, sakit-gigi-tengah-malam, mabuk-laut, rumah-kemalingan, kebakaran-sampah-dan-ilalang (2026-12-13, batch server)
+- tertelan-duri-ikan, cincin-tersangkut-di-jari, mengantuk-saat-menyetir, kabut-tebal-saat-berkendara, akun-whatsapp-dibajak (2026-12-14, batch server)
 
 ## Antrean
-1. tertelan-duri-ikan — duri ikan tersangkut di tenggorokan
-2. cincin-tersangkut-di-jari — cincin tidak bisa dilepas dan jari bengkak
-3. mengantuk-saat-menyetir — kantuk berat di perjalanan jauh
-4. kabut-tebal-saat-berkendara — jarak pandang tiba-tiba pendek
-5. akun-whatsapp-dibajak — akun diambil alih orang lain
-6. kecopetan-di-tempat-umum — sadar dompet atau ponsel dicopet
-7. kaca-pecah-di-lantai — gelas pecah berserakan, ada anak di rumah
-8. lem-super-menempel-di-kulit — jari lengket kena lem super
-9. asam-lambung-kambuh — perih ulu hati mendadak
-10. menerobos-genangan-dengan-motor — motor mati di genangan air
-11. atap-bocor-saat-hujan-deras — air menetes dekat lampu dan stopkontak
+1. kecopetan-di-tempat-umum — sadar dompet atau ponsel dicopet
+2. kaca-pecah-di-lantai — gelas pecah berserakan, ada anak di rumah
+3. lem-super-menempel-di-kulit — jari lengket kena lem super
+4. asam-lambung-kambuh — perih ulu hati mendadak
+5. menerobos-genangan-dengan-motor — motor mati di genangan air
+6. atap-bocor-saat-hujan-deras — air menetes dekat lampu dan stopkontak
+7. rem-motor-mendadak-los — rem motor tidak menggigit di turunan
+8. tersiram-air-panas-di-dapur — panci tumpah, anak ada di dekat kompor
+9. bisul-pecah — bisul pecah dan mulai bernanah
+10. kelelawar-masuk-rumah — kelelawar terbang di dalam kamar
+11. anak-tersengat-stopkontak — anak memasukkan benda ke stopkontak
+12. terjebak-macet-berjam-jam — macet total, bensin dan air minum menipis
+13. koper-hilang-di-bandara — koper tidak muncul di ban berjalan
+14. ketinggalan-pesawat — terlambat sampai di gerbang keberangkatan
+15. gendang-telinga-sakit-di-pesawat — telinga nyeri saat pesawat turun
+16. kulit-terbakar-matahari — kulit merah dan perih setelah dari pantai
+17. alergi-kosmetik — wajah gatal dan bengkak setelah memakai produk baru
