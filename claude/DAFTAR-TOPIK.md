@@ -27,22 +27,18 @@ Slug = nama folder episode.
 - digigit-monyet, jari-terjepit-pintu, kehabisan-bensin-di-jalan, terkunci-di-luar-rumah, lansia-jatuh-di-kamar-mandi (2026-12-12, batch server)
 - kepala-terbentur, sakit-gigi-tengah-malam, mabuk-laut, rumah-kemalingan, kebakaran-sampah-dan-ilalang (2026-12-13, batch server)
 - tertelan-duri-ikan, cincin-tersangkut-di-jari, mengantuk-saat-menyetir, kabut-tebal-saat-berkendara, akun-whatsapp-dibajak (2026-12-14, batch server)
+- kecopetan-di-tempat-umum, kaca-pecah-di-lantai, lem-super-menempel-di-kulit, asam-lambung-kambuh, menerobos-genangan-dengan-motor (2026-12-18, batch server)
 
 ## Antrean
-1. kecopetan-di-tempat-umum — sadar dompet atau ponsel dicopet
-2. kaca-pecah-di-lantai — gelas pecah berserakan, ada anak di rumah
-3. lem-super-menempel-di-kulit — jari lengket kena lem super
-4. asam-lambung-kambuh — perih ulu hati mendadak
-5. menerobos-genangan-dengan-motor — motor mati di genangan air
-6. atap-bocor-saat-hujan-deras — air menetes dekat lampu dan stopkontak
-7. rem-motor-mendadak-los — rem motor tidak menggigit di turunan
-8. tersiram-air-panas-di-dapur — panci tumpah, anak ada di dekat kompor
-9. bisul-pecah — bisul pecah dan mulai bernanah
-10. kelelawar-masuk-rumah — kelelawar terbang di dalam kamar
-11. anak-tersengat-stopkontak — anak memasukkan benda ke stopkontak
-12. terjebak-macet-berjam-jam — macet total, bensin dan air minum menipis
-13. koper-hilang-di-bandara — koper tidak muncul di ban berjalan
-14. ketinggalan-pesawat — terlambat sampai di gerbang keberangkatan
-15. gendang-telinga-sakit-di-pesawat — telinga nyeri saat pesawat turun
-16. kulit-terbakar-matahari — kulit merah dan perih setelah dari pantai
-17. alergi-kosmetik — wajah gatal dan bengkak setelah memakai produk baru
+1. atap-bocor-saat-hujan-deras — air menetes dekat lampu dan stopkontak
+2. rem-motor-mendadak-los — rem motor tidak menggigit di turunan
+3. tersiram-air-panas-di-dapur — panci tumpah, anak ada di dekat kompor
+4. bisul-pecah — bisul pecah dan mulai bernanah
+5. kelelawar-masuk-rumah — kelelawar terbang di dalam kamar
+6. anak-tersengat-stopkontak — anak memasukkan benda ke stopkontak
+7. terjebak-macet-berjam-jam — macet total, bensin dan air minum menipis
+8. koper-hilang-di-bandara — koper tidak muncul di ban berjalan
+9. ketinggalan-pesawat — terlambat sampai di gerbang keberangkatan
+10. gendang-telinga-sakit-di-pesawat — telinga nyeri saat pesawat turun
+11. kulit-terbakar-matahari — kulit merah dan perih setelah dari pantai
+12. alergi-kosmetik — wajah gatal dan bengkak setelah memakai produk baru

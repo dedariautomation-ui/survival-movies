@@ -108,6 +108,11 @@
 - mengantuk-saat-menyetir
 - kabut-tebal-saat-berkendara
 - akun-whatsapp-dibajak
+- kecopetan-di-tempat-umum
+- kaca-pecah-di-lantai
+- lem-super-menempel-di-kulit
+- asam-lambung-kambuh
+- menerobos-genangan-dengan-motor
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
