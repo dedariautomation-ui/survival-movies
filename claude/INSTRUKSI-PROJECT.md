@@ -113,6 +113,11 @@
 - lem-super-menempel-di-kulit
 - asam-lambung-kambuh
 - menerobos-genangan-dengan-motor
+- atap-bocor-saat-hujan-deras
+- rem-motor-mendadak-los
+- tersiram-air-panas-di-dapur
+- bisul-pecah
+- kelelawar-masuk-rumah
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
