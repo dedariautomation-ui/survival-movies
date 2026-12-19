@@ -118,6 +118,11 @@
 - tersiram-air-panas-di-dapur
 - bisul-pecah
 - kelelawar-masuk-rumah
+- anak-tersengat-stopkontak
+- terjebak-macet-berjam-jam
+- koper-hilang-di-bandara
+- ketinggalan-pesawat
+- gendang-telinga-sakit-di-pesawat
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 

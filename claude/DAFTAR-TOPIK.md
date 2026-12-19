@@ -29,21 +29,22 @@ Slug = nama folder episode.
 - tertelan-duri-ikan, cincin-tersangkut-di-jari, mengantuk-saat-menyetir, kabut-tebal-saat-berkendara, akun-whatsapp-dibajak (2026-12-14, batch server)
 - kecopetan-di-tempat-umum, kaca-pecah-di-lantai, lem-super-menempel-di-kulit, asam-lambung-kambuh, menerobos-genangan-dengan-motor (2026-12-18, batch server)
 - atap-bocor-saat-hujan-deras, rem-motor-mendadak-los, tersiram-air-panas-di-dapur, bisul-pecah, kelelawar-masuk-rumah (2026-12-19, batch server)
+- anak-tersengat-stopkontak, terjebak-macet-berjam-jam, koper-hilang-di-bandara, ketinggalan-pesawat, gendang-telinga-sakit-di-pesawat (2026-12-20, batch server)
 
 ## Antrean
-1. anak-tersengat-stopkontak — anak memasukkan benda ke stopkontak
-2. terjebak-macet-berjam-jam — macet total, bensin dan air minum menipis
-3. koper-hilang-di-bandara — koper tidak muncul di ban berjalan
-4. ketinggalan-pesawat — terlambat sampai di gerbang keberangkatan
-5. gendang-telinga-sakit-di-pesawat — telinga nyeri saat pesawat turun
-6. kulit-terbakar-matahari — kulit merah dan perih setelah dari pantai
-7. alergi-kosmetik — wajah gatal dan bengkak setelah memakai produk baru
-8. lintah-menempel-di-kulit — lintah menempel di kaki saat trekking atau di sawah
-9. terinjak-bulu-babi — kaki tertusuk duri bulu babi di pantai
-10. terpeleset-di-lantai-basah — jatuh di lantai licin dan pinggang nyeri
-11. kaca-depan-mobil-retak — kaca depan mobil retak saat sedang melaju
-12. tersesat-di-kota-hp-mati — tersesat di kota asing dan baterai ponsel habis
-13. kulkas-mati-makanan-terancam-basi — kulkas mati, stok makanan di dalamnya menghangat
-14. sandal-tersangkut-di-eskalator — sandal atau ujung baju terjepit di eskalator
-15. terjebak-di-toilet-umum — kunci toilet umum macet dari dalam
-16. kena-gas-air-mata — terkena gas air mata saat terjebak di dekat kericuhan
+1. kulit-terbakar-matahari — kulit merah dan perih setelah dari pantai
+2. alergi-kosmetik — wajah gatal dan bengkak setelah memakai produk baru
+3. lintah-menempel-di-kulit — lintah menempel di kaki saat trekking atau di sawah
+4. terinjak-bulu-babi — kaki tertusuk duri bulu babi di pantai
+5. terpeleset-di-lantai-basah — jatuh di lantai licin dan pinggang nyeri
+6. kaca-depan-mobil-retak — kaca depan mobil retak saat sedang melaju
+7. tersesat-di-kota-hp-mati — tersesat di kota asing dan baterai ponsel habis
+8. kulkas-mati-makanan-terancam-basi — kulkas mati, stok makanan di dalamnya menghangat
+9. sandal-tersangkut-di-eskalator — sandal atau ujung baju terjepit di eskalator
+10. terjebak-di-toilet-umum — kunci toilet umum macet dari dalam
+11. kena-gas-air-mata — terkena gas air mata saat terjebak di dekat kericuhan
+12. tabrak-lari — ditabrak kendaraan lain dan pelakunya kabur
+13. kuku-copot — kuku jari terlepas setelah terbentur
+14. sakit-punggung-mendadak — pinggang terkunci setelah mengangkat barang berat
+15. aki-mobil-tekor — mobil tidak mau menyala di parkiran
+16. keracunan-singkong — mual dan pusing setelah makan singkong yang salah olah
