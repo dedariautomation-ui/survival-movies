@@ -123,6 +123,11 @@
 - koper-hilang-di-bandara
 - ketinggalan-pesawat
 - gendang-telinga-sakit-di-pesawat
+- kulit-terbakar-matahari
+- alergi-kosmetik
+- lintah-menempel-di-kulit
+- terinjak-bulu-babi
+- terpeleset-di-lantai-basah
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 

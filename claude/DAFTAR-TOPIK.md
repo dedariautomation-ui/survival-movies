@@ -30,21 +30,17 @@ Slug = nama folder episode.
 - kecopetan-di-tempat-umum, kaca-pecah-di-lantai, lem-super-menempel-di-kulit, asam-lambung-kambuh, menerobos-genangan-dengan-motor (2026-12-18, batch server)
 - atap-bocor-saat-hujan-deras, rem-motor-mendadak-los, tersiram-air-panas-di-dapur, bisul-pecah, kelelawar-masuk-rumah (2026-12-19, batch server)
 - anak-tersengat-stopkontak, terjebak-macet-berjam-jam, koper-hilang-di-bandara, ketinggalan-pesawat, gendang-telinga-sakit-di-pesawat (2026-12-20, batch server)
+- kulit-terbakar-matahari, alergi-kosmetik, lintah-menempel-di-kulit, terinjak-bulu-babi, terpeleset-di-lantai-basah (2026-12-21, batch server)
 
 ## Antrean
-1. kulit-terbakar-matahari — kulit merah dan perih setelah dari pantai
-2. alergi-kosmetik — wajah gatal dan bengkak setelah memakai produk baru
-3. lintah-menempel-di-kulit — lintah menempel di kaki saat trekking atau di sawah
-4. terinjak-bulu-babi — kaki tertusuk duri bulu babi di pantai
-5. terpeleset-di-lantai-basah — jatuh di lantai licin dan pinggang nyeri
-6. kaca-depan-mobil-retak — kaca depan mobil retak saat sedang melaju
-7. tersesat-di-kota-hp-mati — tersesat di kota asing dan baterai ponsel habis
-8. kulkas-mati-makanan-terancam-basi — kulkas mati, stok makanan di dalamnya menghangat
-9. sandal-tersangkut-di-eskalator — sandal atau ujung baju terjepit di eskalator
-10. terjebak-di-toilet-umum — kunci toilet umum macet dari dalam
-11. kena-gas-air-mata — terkena gas air mata saat terjebak di dekat kericuhan
-12. tabrak-lari — ditabrak kendaraan lain dan pelakunya kabur
-13. kuku-copot — kuku jari terlepas setelah terbentur
-14. sakit-punggung-mendadak — pinggang terkunci setelah mengangkat barang berat
-15. aki-mobil-tekor — mobil tidak mau menyala di parkiran
-16. keracunan-singkong — mual dan pusing setelah makan singkong yang salah olah
+1. kaca-depan-mobil-retak — kaca depan mobil retak saat sedang melaju
+2. tersesat-di-kota-hp-mati — tersesat di kota asing dan baterai ponsel habis
+3. kulkas-mati-makanan-terancam-basi — kulkas mati, stok makanan di dalamnya menghangat
+4. sandal-tersangkut-di-eskalator — sandal atau ujung baju terjepit di eskalator
+5. terjebak-di-toilet-umum — kunci toilet umum macet dari dalam
+6. kena-gas-air-mata — terkena gas air mata saat terjebak di dekat kericuhan
+7. tabrak-lari — ditabrak kendaraan lain dan pelakunya kabur
+8. kuku-copot — kuku jari terlepas setelah terbentur
+9. sakit-punggung-mendadak — pinggang terkunci setelah mengangkat barang berat
+10. aki-mobil-tekor — mobil tidak mau menyala di parkiran
+11. keracunan-singkong — mual dan pusing setelah makan singkong yang salah olah
