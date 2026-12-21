@@ -128,6 +128,11 @@
 - lintah-menempel-di-kulit
 - terinjak-bulu-babi
 - terpeleset-di-lantai-basah
+- kaca-depan-mobil-retak
+- tersesat-di-kota-hp-mati
+- kulkas-mati-makanan-terancam-basi
+- sandal-tersangkut-di-eskalator
+- terjebak-di-toilet-umum
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
