@@ -32,20 +32,16 @@ Slug = nama folder episode.
 - anak-tersengat-stopkontak, terjebak-macet-berjam-jam, koper-hilang-di-bandara, ketinggalan-pesawat, gendang-telinga-sakit-di-pesawat (2026-12-20, batch server)
 - kulit-terbakar-matahari, alergi-kosmetik, lintah-menempel-di-kulit, terinjak-bulu-babi, terpeleset-di-lantai-basah (2026-12-21, batch server)
 - kaca-depan-mobil-retak, tersesat-di-kota-hp-mati, kulkas-mati-makanan-terancam-basi, sandal-tersangkut-di-eskalator, terjebak-di-toilet-umum (2026-12-22, batch server)
+- kena-gas-air-mata, tabrak-lari, kuku-copot, sakit-punggung-mendadak, aki-mobil-tekor (2026-12-23, batch server)
 
 ## Antrean
-1. kena-gas-air-mata — terkena gas air mata saat terjebak di dekat kericuhan
-2. tabrak-lari — ditabrak kendaraan lain dan pelakunya kabur
-3. kuku-copot — kuku jari terlepas setelah terbentur
-4. sakit-punggung-mendadak — pinggang terkunci setelah mengangkat barang berat
-5. aki-mobil-tekor — mobil tidak mau menyala di parkiran
-6. keracunan-singkong — mual dan pusing setelah makan singkong yang salah olah
-7. ulat-bulu-menempel-di-kulit — kulit gatal dan bentol setelah tersentuh ulat bulu
-8. mobil-mogok-di-perlintasan-kereta — mesin mati tepat di rel kereta
-9. mata-terkena-cabai — mata perih setelah mengulek atau memegang cabai
-10. jari-teriris-pisau — jari teriris saat memotong bahan masakan
-11. vertigo-mendadak — kepala berputar hebat saat bangun tidur
-12. motor-terbakar — motor mengeluarkan asap dan api di jalan
-13. ban-motor-bocor-di-jalan — ban motor kempes mendadak saat melaju
-14. digigit-tikus — tangan atau kaki digigit tikus di rumah
-15. mobil-tergelincir-di-jalan-licin — mobil selip saat hujan deras
+1. keracunan-singkong — mual dan pusing setelah makan singkong yang salah olah
+2. ulat-bulu-menempel-di-kulit — kulit gatal dan bentol setelah tersentuh ulat bulu
+3. mobil-mogok-di-perlintasan-kereta — mesin mati tepat di rel kereta
+4. mata-terkena-cabai — mata perih setelah mengulek atau memegang cabai
+5. jari-teriris-pisau — jari teriris saat memotong bahan masakan
+6. vertigo-mendadak — kepala berputar hebat saat bangun tidur
+7. motor-terbakar — motor mengeluarkan asap dan api di jalan
+8. ban-motor-bocor-di-jalan — ban motor kempes mendadak saat melaju
+9. digigit-tikus — tangan atau kaki digigit tikus di rumah
+10. mobil-tergelincir-di-jalan-licin — mobil selip saat hujan deras

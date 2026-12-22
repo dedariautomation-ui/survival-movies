@@ -1,0 +1,23 @@
+[
+{"end": 4.08, "lines": [[0.81, "l", "*diserempet*", "pop"], [2.2, "m", "pengemudi", "slide"], [3.08, "l", "*kabur*", "pop"]]},
+{"end": 9.11, "lines": [[5.28, "l", "*mengejar?*", "pop"], [8.11, "hl", "*jangan dulu*", "pop"]]},
+{"end": 12.36, "lines": [[9.81, "l", "*menepi*", "pop"], [11.36, "m", "periksa tubuhmu", "slide"]]},
+{"end": 15.37, "lines": [[13.56, "l", "luka *berat?*", "pop"], [14.37, "m", "jangan memaksa bergerak", "slide"]]},
+{"end": 18.99, "lines": [[16.74, "m", "telepon polisi", "slide"], [17.99, "l", "*110*", "pop"]]},
+{"end": 21.48, "lines": [[19.06, "l", "*catat*", "pop"], [20.51, "l", "*pelat nomor*", "pop"]]},
+{"end": 24.31, "lines": [[21.53, "m", "warna & jenis", "slide"], [23.31, "l", "*arah kabur*", "pop"]]},
+{"end": 26.08, "lines": [[24.59, "m", "jam", "slide"], [25.08, "l", "& *lokasi*", "pop"]]},
+{"end": 28.94, "lines": [[27.13, "l", "*foto*", "pop"], [27.94, "m", "luka & kerusakan", "slide"]]},
+{"end": 34.74, "lines": [[31.25, "l", "nomor *saksi*", "pop"], [33.26, "m", "ada kamera", "slide"], [33.74, "l", "*CCTV?*", "pop"]]},
+{"end": 39.33, "lines": [[36.15, "l", "*laporan polisi*", "pop"], [38.64, "m", "periksa ke", "slide"], [39.01, "l", "*rumah sakit*", "pop"]]},
+{"end": 42.15, "lines": [[39.38, "m", "simpan", "slide"], [40.05, "l", "*surat laporan*", "pop"], [41.15, "m", "& kuitansi", "slide"]]},
+{"end": 44.86, "lines": [[42.7, "hl", "*jangan mengejar*", "pop"], [43.86, "m", "atau menghakimi sendiri", "slide"]]},
+{"end": 49.02, "lines": [[46.33, "l", "biar *polisi*", "pop"], [47.03, "m", "menelusuri", "slide"], [48.02, "l", "dari *bukti*", "pop"]]},
+{"end": 53.43, "lines": [[50.03, "m", "korban tabrak lari", "slide"], [52.43, "l", "*santunan Jasa Raharja*", "pop"]]},
+{"end": 55.78, "lines": [[54.3, "m", "asalkan ada", "slide"], [54.78, "l", "*laporan polisi*", "pop"]]},
+{"end": 57.05, "lines": [[56.05, "l", "ingat *urutannya*", "slide"]]},
+{"end": 57.45, "lines": [[57.13, "l", "*menepi*", "pop"]]},
+{"end": 57.84, "lines": [[57.5, "l", "*catat*", "pop"]]},
+{"end": 58.35, "lines": [[57.89, "l", "*foto*", "pop"]]},
+{"end": 59.65, "lines": [[58.4, "m", "lalu", "slide"], [58.65, "l", "*lapor*", "pop"]]}
+]

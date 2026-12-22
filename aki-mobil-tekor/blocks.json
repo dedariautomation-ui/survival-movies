@@ -1,0 +1,20 @@
+[
+{"end": 3.02, "lines": [[0.3, "m", "mobil di parkiran", "slide"], [2.02, "l", "*tidak mau menyala*", "pop"]]},
+{"end": 9.29, "lines": [[5.98, "l", "*jepit kabel jumper*", "pop"], [7.29, "m", "asal-asalan?", "slide"], [8.29, "hl", "*jangan dulu*", "pop"]]},
+{"end": 11.45, "lines": [[9.94, "l", "*matikan*", "pop"], [10.45, "m", "lampu, AC, kelistrikan", "slide"]]},
+{"end": 17.99, "lines": [[13.21, "l", "*kabel jumper*", "pop"], [15.03, "m", "minta tolong", "slide"], [16.99, "l", "mobil *donor*", "pop"]]},
+{"end": 20.22, "lines": [[18.19, "m", "pastikan", "slide"], [19.22, "l", "*mesin mati*", "pop"]]},
+{"end": 24.76, "lines": [[21.0, "l", "kabel *merah*", "pop"], [21.94, "m", "plus donor", "slide"], [23.76, "l", "*plus mobilmu*", "pop"]]},
+{"end": 28.54, "lines": [[26.59, "l", "kabel *hitam*", "pop"], [27.55, "m", "minus donor", "slide"]]},
+{"end": 34.32, "lines": [[28.59, "m", "ujung satunya", "slide"], [30.92, "l", "*logam bodi*", "pop"], [32.92, "m", "tidak dicat", "slide"], [33.32, "l", "*jauh dari aki*", "pop"]]},
+{"end": 37.71, "lines": [[34.66, "l", "*nyalakan*", "pop"], [35.65, "m", "donor dulu", "slide"], [36.71, "l", "lalu *mobilmu*", "pop"]]},
+{"end": 42.56, "lines": [[38.45, "l", "*lepas terbalik*", "pop"], [40.72, "m", "mulai dari", "slide"], [41.79, "l", "*hitam*", "pop"]]},
+{"end": 44.85, "lines": [[42.61, "hl", "*jangan bersentuhan*", "pop"], [43.85, "m", "kedua penjepit", "slide"]]},
+{"end": 50.15, "lines": [[46.53, "m", "tetap mati?", "slide"], [48.17, "l", "*bengkel*", "pop"], [49.41, "m", "/ derek", "slide"]]},
+{"end": 55.59, "lines": [[50.2, "m", "hitam terakhir ke bodi", "slide"], [53.15, "l", "*percikan api*", "pop"], [54.72, "m", "tidak di dekat aki", "slide"]]},
+{"end": 56.64, "lines": [[55.64, "l", "ingat *urutannya*", "slide"]]},
+{"end": 57.2, "lines": [[56.77, "l", "*matikan*", "pop"]]},
+{"end": 57.61, "lines": [[57.25, "l", "*merah*", "pop"]]},
+{"end": 58.05, "lines": [[57.66, "l", "*hitam*", "pop"]]},
+{"end": 59.35, "lines": [[58.1, "m", "lalu", "slide"], [58.35, "l", "*nyalakan*", "pop"]]}
+]

@@ -133,6 +133,11 @@
 - kulkas-mati-makanan-terancam-basi
 - sandal-tersangkut-di-eskalator
 - terjebak-di-toilet-umum
+- kena-gas-air-mata
+- tabrak-lari
+- kuku-copot
+- sakit-punggung-mendadak
+- aki-mobil-tekor
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 
