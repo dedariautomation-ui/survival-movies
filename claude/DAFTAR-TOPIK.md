@@ -33,15 +33,21 @@ Slug = nama folder episode.
 - kulit-terbakar-matahari, alergi-kosmetik, lintah-menempel-di-kulit, terinjak-bulu-babi, terpeleset-di-lantai-basah (2026-12-21, batch server)
 - kaca-depan-mobil-retak, tersesat-di-kota-hp-mati, kulkas-mati-makanan-terancam-basi, sandal-tersangkut-di-eskalator, terjebak-di-toilet-umum (2026-12-22, batch server)
 - kena-gas-air-mata, tabrak-lari, kuku-copot, sakit-punggung-mendadak, aki-mobil-tekor (2026-12-23, batch server)
+- keracunan-singkong, ulat-bulu-menempel-di-kulit, mobil-mogok-di-perlintasan-kereta, mata-terkena-cabai, jari-teriris-pisau (2026-12-24, batch server)
 
 ## Antrean
-1. keracunan-singkong — mual dan pusing setelah makan singkong yang salah olah
-2. ulat-bulu-menempel-di-kulit — kulit gatal dan bentol setelah tersentuh ulat bulu
-3. mobil-mogok-di-perlintasan-kereta — mesin mati tepat di rel kereta
-4. mata-terkena-cabai — mata perih setelah mengulek atau memegang cabai
-5. jari-teriris-pisau — jari teriris saat memotong bahan masakan
-6. vertigo-mendadak — kepala berputar hebat saat bangun tidur
-7. motor-terbakar — motor mengeluarkan asap dan api di jalan
-8. ban-motor-bocor-di-jalan — ban motor kempes mendadak saat melaju
-9. digigit-tikus — tangan atau kaki digigit tikus di rumah
-10. mobil-tergelincir-di-jalan-licin — mobil selip saat hujan deras
+1. vertigo-mendadak — kepala berputar hebat saat bangun tidur
+2. motor-terbakar — motor mengeluarkan asap dan api di jalan
+3. ban-motor-bocor-di-jalan — ban motor kempes mendadak saat melaju
+4. digigit-tikus — tangan atau kaki digigit tikus di rumah
+5. mobil-tergelincir-di-jalan-licin — mobil selip saat hujan deras
+6. keracunan-jamur — mual dan muntah setelah makan jamur liar
+7. hp-baterai-menggembung — baterai ponsel menggembung dan panas
+8. tertusuk-patil-lele — tangan tertusuk patil ikan lele saat membersihkan ikan
+9. digigit-semut-api — kulit perih dan bentol setelah digigit semut api
+10. keracunan-pestisida — pusing dan mual setelah menyemprot hama tanpa pelindung
+11. kehilangan-kunci-motor — kunci motor hilang saat jauh dari rumah
+12. pipa-air-bocor-di-rumah — pipa pecah dan air menyembur di dalam rumah
+13. kecelakaan-sepeda — jatuh dari sepeda dan lecet di jalan
+14. tersengat-ikan-pari — kaki tersengat ikan pari di pantai
+15. lemas-saat-berpuasa — badan lemas dan pusing saat puasa

@@ -138,6 +138,11 @@
 - kuku-copot
 - sakit-punggung-mendadak
 - aki-mobil-tekor
+- keracunan-singkong
+- ulat-bulu-menempel-di-kulit
+- mobil-mogok-di-perlintasan-kereta
+- mata-terkena-cabai
+- jari-teriris-pisau
 (Daftar lengkap dan antrean topik: `claude/DAFTAR-TOPIK.md`; resep produksi: `claude/CARA-PRODUKSI.md`.)
 (Semua folder episode ada di dalam ~/Movies/survival-series.)
 

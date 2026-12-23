@@ -1,0 +1,19 @@
+[
+{"end": 3.95, "lines": [[1.04, "l", "makan *singkong*", "pop"], [2.95, "l", "*mual*, pusing, lemas", "pop"]]},
+{"end": 8.73, "lines": [[4.77, "l", "*tiduran saja?*", "pop"], [7.73, "hl", "*jangan dulu*", "pop"]]},
+{"end": 14.85, "lines": [[9.39, "l", "*berhenti makan*", "pop"], [11.05, "l", "*simpan sisanya*", "pop"], [13.85, "m", "untuk petugas kesehatan", "slide"]]},
+{"end": 21.32, "lines": [[16.31, "l", "*minta tolong*", "pop"], [18.63, "l", "telepon *119*", "pop"], [20.62, "l", "atau ke *IGD*", "pop"]]},
+{"end": 22.37, "lines": [[21.37, "hl", "*jangan sendirian*", "pop"]]},
+{"end": 27.33, "lines": [[24.6, "l", "*muntah* / mengantuk", "pop"], [26.33, "l", "*baringkan miring*", "pop"]]},
+{"end": 30.66, "lines": [[27.85, "m", "jalan napas tetap terbuka", "slide"], [29.66, "l", "*tunggu* di sampingnya", "pop"]]},
+{"end": 35.11, "lines": [[32.91, "l", "*jangan ramuan*", "pop"], [34.11, "m", "minuman penawar sendiri", "slide"]]},
+{"end": 38.3, "lines": [[35.96, "l", "keracunan *sianida*", "pop"], [37.3, "m", "harus tenaga medis", "slide"]]},
+{"end": 43.94, "lines": [[39.83, "l", "*kupas* bersih", "pop"], [41.64, "l", "*rendam* dalam air", "pop"], [42.94, "l", "*masak* sampai matang", "pop"]]},
+{"end": 49.06, "lines": [[47.05, "l", "sangat *pahit*?", "pop"], [48.06, "l", "*buang*", "pop"]]},
+{"end": 53.16, "lines": [[49.58, "l", "singkong *mentah*", "pop"], [52.16, "m", "bisa melepaskan sianida", "slide"]]},
+{"end": 54.57, "lines": [[53.58, "l", "ingat *urutannya*", "slide"]]},
+{"end": 55.47, "lines": [[54.62, "l", "*berhenti makan*", "pop"]]},
+{"end": 56.27, "lines": [[55.52, "l", "*minta tolong*", "pop"]]},
+{"end": 57.32, "lines": [[56.32, "l", "*baringkan miring*", "pop"]]},
+{"end": 58.77, "lines": [[57.42, "m", "lalu", "slide"], [57.77, "l", "*IGD*", "pop"]]}
+]
